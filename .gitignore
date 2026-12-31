@@ -1,0 +1,7 @@
+# 总结/笔记 Markdown 不上传 GitHub，只保留在本地
+*.md
+
+# 依赖与系统文件
+node_modules/
+.DS_Store
+Thumbs.db
