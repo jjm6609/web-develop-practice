@@ -1,4 +1,38 @@
-/* 取消浏览器默认的页面间距（默认 body 有 8px margin） */
+/* ============================================
+   CSS 属性 / 参数中文对照
+   --------------------------------------------
+   margin                       外边距：元素与外部其他元素之间的距离
+   padding                      内边距：边框与内部内容之间的距离
+   box-sizing: border-box       盒模型算法：设置的宽高包含内边距和边框
+   width / height               宽度 / 高度
+   color                        文字颜色
+   background-color             背景色
+   background-image             背景图（渐变也属于背景图）
+   background-size              背景图尺寸
+   background-position          背景图位置（水平 垂直）
+   text-align: center           文字水平对齐：居中
+   display: flex                弹性盒布局：子元素默认排成一行
+   align-items: center          交叉轴（默认垂直方向）对齐：居中
+   justify-content: center      主轴（默认水平方向）对齐：居中
+   gap                          子元素之间的间距
+   border: 1px solid ...        边框：宽度、线型（solid 实线）、颜色
+   border-radius                圆角半径
+   cursor: pointer              鼠标指针形状：小手
+   transition                   过渡：属性变化时平滑动画
+   linear-gradient(135deg, ...) 线性渐变：135deg 是方向角度
+   animation: 名称 4s ease infinite   动画：名称、时长、缓动函数、无限循环
+   @keyframes                   定义关键帧（0% → 50% → 100%）
+   :hover                       伪类：鼠标悬停时生效
+
+   颜色写法：
+   #fff                         十六进制颜色（#ffffff 的缩写，白色）
+   rgb(红, 绿, 蓝)               每个通道 0~255
+   rgba(红, 绿, 蓝, 不透明度)     不透明度 0~1（0 全透明，1 不透明）
+
+   单位：px 像素；% 百分比；s 秒；deg 角度
+   margin / padding 简写：1 个值写四边；2 个值写 上下 / 左右；4 个值写 上 / 右 / 下 / 左
+   ============================================ */
+
 * {
     margin: 0;
     padding: 0;
@@ -15,8 +49,9 @@ body {
 }
 
 .title_table {
-    background-color : rgba(238, 227, 227, 0.5);
+    background-color: rgba(238, 227, 227, 0.5);
 }
+
 .conTent {
     display: flex;
     align-items: center;
@@ -40,7 +75,6 @@ body {
     background-color: rgba(238, 227, 227, 0.8);
 }
 
-/* 效果展示区：基础样式 */
 .setbox {
     width: 200px;
     height: 120px;
@@ -50,7 +84,6 @@ body {
     transition: width 0.3s, height 0.3s, background-color 0.3s;
 }
 
-/* 三种效果类：由 JS 控制加在 .setbox 上 */
 .setbox.is-color {
     background-color: rgb(150, 190, 230);
 }
